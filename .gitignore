@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+results/*.db
+results/*.db-wal
+results/*.db-shm
+results/narrator_cache.json

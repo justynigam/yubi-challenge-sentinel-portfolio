@@ -1,0 +1,33 @@
+[project]
+name = "yubi-challenge-p5"
+version = "0.1.0"
+description = "Autonomous Portfolio Management System with deterministic compliance gate"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib==3.10.0",
+    "numpy==2.2.2",
+    "polars==1.21.0",
+    "pydantic==2.10.6",
+    "pyyaml==6.0.2",
+    "rich==13.9.4",
+    "typer==0.15.1",
+]
+
+[dependency-groups]
+dev = [
+    "hypothesis==6.125.1",
+    "pytest==8.3.4",
+    "ruff==0.9.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

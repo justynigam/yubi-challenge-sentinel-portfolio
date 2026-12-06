@@ -1,0 +1,68 @@
+version: 1
+
+global_banned_ratings:
+  - D
+
+profiles:
+  LOW:
+    max_single_bond_weight: "0.15"
+    min_cash_buffer_pct: "0.10"
+    max_single_trade_pct: "0.10"
+    max_daily_turnover_pct: "0.20"
+    banned_sectors:
+      - Crypto
+      - Venture
+    banned_ratings:
+      - BB+
+      - BB
+      - BB-
+      - B+
+      - B
+      - B-
+      - CCC
+      - CC
+      - C
+      - D
+    max_rating_band_weight:
+      AAA: "1.00"
+      AA: "0.80"
+      A: "0.40"
+      BBB: "0.15"
+      HY: "0.00"
+      D: "0.00"
+
+  MEDIUM:
+    max_single_bond_weight: "0.20"
+    min_cash_buffer_pct: "0.05"
+    max_single_trade_pct: "0.15"
+    max_daily_turnover_pct: "0.35"
+    banned_sectors:
+      - Crypto
+    banned_ratings:
+      - CCC
+      - CC
+      - C
+      - D
+    max_rating_band_weight:
+      AAA: "1.00"
+      AA: "1.00"
+      A: "0.70"
+      BBB: "0.40"
+      HY: "0.15"
+      D: "0.00"
+
+  HIGH:
+    max_single_bond_weight: "0.25"
+    min_cash_buffer_pct: "0.02"
+    max_single_trade_pct: "0.25"
+    max_daily_turnover_pct: "0.50"
+    banned_sectors: []
+    banned_ratings:
+      - D
+    max_rating_band_weight:
+      AAA: "1.00"
+      AA: "1.00"
+      A: "1.00"
+      BBB: "0.75"
+      HY: "0.45"
+      D: "0.00"
