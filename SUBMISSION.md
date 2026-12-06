@@ -2,7 +2,7 @@
 **Candidate Name:** Nigam Prasad Lenka  
 **Institution & Roll Identifier:** VIT Bhopal University | 23BCE11432  
 **GitHub Repository Link:** https://github.com/justynigam/yubi-challenge-sentinel-portfolio  
-**Target Commit Hash:** [Exact 7-to-40 character SHA]
+**Target Commit Hash:** 2a8ce9eb2d241a7b0b857e8ac033d4507725cda5
 
 ---
 
